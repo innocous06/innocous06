@@ -5,9 +5,6 @@
 </div>
 
 ```bash
-~ whoami
-  innocous
-
 ~ cat focus.txt
   • Database Architecture & Transactional Schemas
   • Zero-Dependency Encrypted VPN Protocols
