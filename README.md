@@ -145,7 +145,7 @@ High-speed peer-to-peer file transfer engine for direct Wi-Fi 6 streaming - skip
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-c9654a?style=for-the-badge&logoColor=white)](https://url.600266.xyz/portfolio)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-c9654a?style=for-the-badge&logoColor=white)](https://url.600266.xyz/innocv)
 &nbsp;
 &nbsp;
 [![Email](https://img.shields.io/badge/Email-18181f?style=for-the-badge&logo=maildotru&logoColor=c9654a)](mailto:innocous@duck.com)
