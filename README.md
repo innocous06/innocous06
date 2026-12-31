@@ -121,10 +121,10 @@ High-throughput automated data ingestion suite using subprocess-driven Aria2 eng
 <tr>
 <td width="50%" valign="top">
 
-#### [`netpulse`](https://github.com/innocous06/netPulse) &nbsp; ![Node.js](https://img.shields.io/badge/Node.js-c9654a?style=flat-square&logo=nodedotjs&logoColor=white)
-Self-hosted network diagnostics suite measuring real bandwidth, jitter, and packet loss - built to defeat the compression and caching tricks that inflate results on commercial speed tests.
-* **Precision:** 50Hz WebSocket telemetry for sub-millisecond RTT sampling; confirmed 1.0x compression ratio on payloads.
-* **Stack:** `Node.js` · `Express` · `WebSockets` · `Nginx` · `Cloudflare Pages`
+#### [`mail-serv`](https://github.com/innocous06/mail-serv) &nbsp; ![Go](https://img.shields.io/badge/Go-c9654a?style=flat-square&logo=go&logoColor=white)
+Self-hosted multi-domain email platform isolating a loopback-only mail core behind tunnel ingress and a custom Go BFF - pairing a sandboxed React webmail client with a native Android app.
+* **Auth & Backups:** Edge JWT + TOTP 2FA on web, hardware-backed ECDSA device keys on Android, and encrypted text-only backups.
+* **Stack:** `Go` / `TypeScript` / `Kotlin` / `JMAP` / `TOTP` / `ECDSA`
 
 </td>
 <td width="50%" valign="top">
